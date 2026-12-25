@@ -16,10 +16,6 @@ O NutriBox é uma proposta de site para uma loja fictícia de marmitas saudávei
 
 ![Navegação e apresentação](docs/1_nav_hero.png)
 
-**Benefícios**
-
-![Benefícios do NutriBox](docs/2_benefícios.png)
-
 **Cardápios**
 
 ![Cardápios disponíveis](docs/3_cardápios.png)

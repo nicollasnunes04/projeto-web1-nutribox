@@ -6,8 +6,23 @@ O NutriBox é uma proposta de site para uma loja fictícia de marmitas saudávei
 
 ## 🖥️ Prévia do projeto
 
-*Capturas de tela do site serão adicionadas em breve.*
+### Visão geral
 
+![Página completa do NutriBox](docs/nutribox_full.png)
+
+### Seções do site
+
+**Apresentação inicial**
+
+![Navegação e apresentação](docs/1_nav_hero.png)
+
+**Benefícios**
+
+![Benefícios do NutriBox](docs/2_benefícios.png)
+
+**Cardápios**
+
+![Cardápios disponíveis](docs/3_cardápios.png)
 ## 🛠️ Tecnologias utilizadas
 
 - HTML5

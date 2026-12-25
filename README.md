@@ -23,6 +23,7 @@ O NutriBox é uma proposta de site para uma loja fictícia de marmitas saudávei
 **Cardápios**
 
 ![Cardápios disponíveis](docs/3_cardápios.png)
+
 ## 🛠️ Tecnologias utilizadas
 
 - HTML5

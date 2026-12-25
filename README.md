@@ -29,4 +29,6 @@ Os documentos de orientação fornecidos durante a atividade acadêmica estão d
 
 Projeto desenvolvido como atividade prática da disciplina de Desenvolvimento Web I.
 
-<a href="https://nicollasnunes04.github.io/projeto-web1-nutribox/" target="_blank">🌐 Acesse o NutriBox</a>
+<a href="https://nicollasnunes04.github.io/projeto-web1-nutribox/" target="_blank" rel="noopener noreferrer">
+  🌐 Acesse o NutriBox
+</a>
